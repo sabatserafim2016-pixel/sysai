@@ -346,7 +346,6 @@ namespace sysai
             }
             catch (Exception ex)
             {
-                lblHeed = lblHeard;
                 lblHeard.Text = "Ошибка распознавания: " + ex.Message;
             }
             finally
